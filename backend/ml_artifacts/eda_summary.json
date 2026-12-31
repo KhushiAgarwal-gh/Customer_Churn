@@ -1,0 +1,114 @@
+{
+  "total_rows": 7043,
+  "total_columns": 21,
+  "raw_missing_values": {
+    "customerID": 0,
+    "gender": 0,
+    "SeniorCitizen": 0,
+    "Partner": 0,
+    "Dependents": 0,
+    "tenure": 0,
+    "PhoneService": 0,
+    "MultipleLines": 0,
+    "InternetService": 0,
+    "OnlineSecurity": 0,
+    "OnlineBackup": 0,
+    "DeviceProtection": 0,
+    "TechSupport": 0,
+    "StreamingTV": 0,
+    "StreamingMovies": 0,
+    "Contract": 0,
+    "PaperlessBilling": 0,
+    "PaymentMethod": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 0,
+    "Churn": 0
+  },
+  "blank_total_charges_strings": 11,
+  "duplicate_rows": 0,
+  "duplicate_customer_ids": 0,
+  "churn_counts": {
+    "Churned": 1869,
+    "Retained": 5174
+  },
+  "churn_rate_pct": 26.54,
+  "numeric_summary": {
+    "tenure": {
+      "mean": 32.37,
+      "median": 29.0,
+      "std": 24.56,
+      "min": 0.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "mean": 64.76,
+      "median": 70.35,
+      "std": 30.09,
+      "min": 18.25,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "mean": 2283.3,
+      "median": 1397.47,
+      "std": 2266.77,
+      "min": 18.8,
+      "max": 8684.8
+    }
+  },
+  "churn_by_contract": {
+    "Month-to-month": {
+      "total": 3875,
+      "churned": 1655,
+      "churn_rate_pct": 42.71
+    },
+    "One year": {
+      "total": 1473,
+      "churned": 166,
+      "churn_rate_pct": 11.27
+    },
+    "Two year": {
+      "total": 1695,
+      "churned": 48,
+      "churn_rate_pct": 2.83
+    }
+  },
+  "churn_by_internet": {
+    "DSL": {
+      "total": 2421,
+      "churned": 459,
+      "churn_rate_pct": 18.96
+    },
+    "Fiber optic": {
+      "total": 3096,
+      "churned": 1297,
+      "churn_rate_pct": 41.89
+    },
+    "No": {
+      "total": 1526,
+      "churned": 113,
+      "churn_rate_pct": 7.4
+    }
+  },
+  "churn_by_payment": {
+    "Bank transfer (automatic)": {
+      "total": 1544,
+      "churned": 258,
+      "churn_rate_pct": 16.71
+    },
+    "Credit card (automatic)": {
+      "total": 1522,
+      "churned": 232,
+      "churn_rate_pct": 15.24
+    },
+    "Electronic check": {
+      "total": 2365,
+      "churned": 1071,
+      "churn_rate_pct": 45.29
+    },
+    "Mailed check": {
+      "total": 1612,
+      "churned": 308,
+      "churn_rate_pct": 19.11
+    }
+  }
+}
